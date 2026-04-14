@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="SqlDialectMappings">
+    <file url="file://$PROJECT_DIR$/YEAR-2/DOCKER/containers08-main/sql/schema.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/YEAR-2/SPRING/jdbc-sport-data-app-main/src/main/resources/db/migration/V1__initial-create.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/YEAR-2/SPRING/jdbc-sport-data-app-main/src/main/resources/db/migration/V2__drop-coach-test.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/YEAR-3/Software Design/DesignSoftLabs-main/softLab/src/main/resources/changelog/changeset/create-user-table.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/YEAR-3/Software Design/DesignSoftLabs-main/softLab/src/main/resources/changelog/changeset/insert-data-user-db.sql" dialect="GenericSQL" />
+  </component>
+</project>
