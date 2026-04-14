@@ -1,0 +1,5 @@
+databaseChangeLog:
+  - include:
+      file: changelog/changeset/create-user-table.sql
+  - include:
+      file: changelog/changeset/insert-data-user-db.sql

@@ -1,0 +1,73 @@
+div.container {
+    background-color: rgb(155, 127, 255);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+div.block {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(205, 216, 255);
+    padding: 20px;
+    width: 250px;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: rgb(205, 216, 255);
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+    width: 300px;
+}
+
+label {
+    font-size: 16px;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+}
+a.button {
+    padding: 10px 20px;
+    font-size: 16px;
+    color: white;
+    background-color: rgb(155, 127, 255);
+    text-decoration: none;
+    border-radius: 5px;
+    text-align: center;
+}
+
+a.button_back{
+    padding: 10px 20px;
+    font-size: 16px;
+    color: white;
+    background-color: rgb(158, 57, 57);
+    text-decoration: none;
+    border-radius: 5px;
+    text-align: center;
+}
+
+a.button_back:hover {
+    background-color: rgb(98, 18, 9);
+}
+
+a.button:hover {
+    background-color: rgb(140, 108, 254);
+}

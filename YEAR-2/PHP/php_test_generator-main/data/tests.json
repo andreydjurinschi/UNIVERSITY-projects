@@ -1,0 +1,82 @@
+{
+    "title": "Тест на футбольного фаната",
+    "questions": [
+        {
+            "id": 1,
+            "question_title": "Какая страна выиграла Чемпионат мира по футболу 2018 года?",
+            "answers": [
+                {"answer_title": "Россия", "is_correct": false},
+                {"answer_title": "Бразилия", "is_correct": false},
+                {"answer_title": "Франция", "is_correct": true},
+                {"answer_title": "Германия", "is_correct": false}
+            ],
+            "type": "radio"
+        },
+        {
+            "id": 2,
+            "question_title": "Какая страна выиграла Чемпионат мира по футболу 2014 года?",
+            "answers": [
+                {"answer_title": "Аргентина", "is_correct": false},
+                {"answer_title": "Германия", "is_correct": true},
+                {"answer_title": "Бразилия", "is_correct": false},
+                {"answer_title": "Испания", "is_correct": false}
+            ],
+            "type": "radio"
+        },
+        {
+            "id": 3,
+            "question_title": "Какая команда выиграла Лигу чемпионов УЕФА в 2020 году?",
+            "answers": [
+                {"answer_title": "Бавария", "is_correct": true},
+                {"answer_title": "Пари Сен-Жермен", "is_correct": false},
+                {"answer_title": "Барселона", "is_correct": false},
+                {"answer_title": "Ливерпуль", "is_correct": false}
+            ],
+            "type": "radio"
+        },
+        {
+            "id": 4,
+            "question_title": "Какой футболист является лучшим бомбардиром в истории Лиги чемпионов УЕФА?",
+            "answers": [
+                {"answer_title": "Криштиану Роналду", "is_correct": true},
+                {"answer_title": "Лионель Месси", "is_correct": false},
+                {"answer_title": "Рауэлль", "is_correct": false},
+                {"answer_title": "Карим Бензема", "is_correct": false}
+            ],
+            "type": "radio"
+        },
+        {
+            "id": 5,
+            "question_title": "Какой из этих клубов является старейшим?",
+            "answers": [
+                {"answer_title": "Манчестер Юнайтед", "is_correct": true},
+                {"answer_title": "Ливерпуль", "is_correct": false},
+                {"answer_title": "Челси", "is_correct": false},
+                {"answer_title": "Арсенал", "is_correct": false}
+            ],
+            "type": "radio"
+        },
+        {
+            "id": 6,
+            "question_title": "Какие из этих игроков никогда не играли в футболке Барселоны?",
+            "answers": [
+                {"answer_title": "Давид Вийя", "is_correct": false},
+                {"answer_title": "Жерар Пике", "is_correct": false},
+                {"answer_title": "Криштиану Роналду", "is_correct": true},
+                {"answer_title": "Серхио Рамос", "is_correct": true}
+            ],
+            "type": "checkbox"
+        },
+        {
+            "id": 7,
+            "question_title": "Какие из этих стран принимали Чемпионат мира по футболу?",
+            "answers": [
+                {"answer_title": "Франция", "is_correct": true},
+                {"answer_title": "Греция", "is_correct": false},
+                {"answer_title": "Южная Корея", "is_correct": true},
+                {"answer_title": "Италия", "is_correct": true}
+            ],
+            "type": "checkbox"
+        }
+    ]
+}

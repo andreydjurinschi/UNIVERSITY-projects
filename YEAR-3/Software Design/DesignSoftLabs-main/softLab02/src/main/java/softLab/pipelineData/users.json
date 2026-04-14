@@ -1,0 +1,90 @@
+[
+  {
+    "name": "Alex",
+    "surname": "Herzog",
+    "dateOfBirth": "1997-04-22",
+    "username": "baron_the_best"
+  },
+  {
+    "name": "Tyra",
+    "surname": "Welch",
+    "dateOfBirth": "2025-05-06",
+    "username": "NIGHT_WITCH"
+  },
+  {
+    "name": "Deangelo",
+    "surname": "Howegerlach",
+    "dateOfBirth": "1981-06-22"
+  },
+  {
+    "name": "Janis",
+    "surname": "Labadie",
+    "dateOfBirth": "1977-02-09",
+    "username": "Clash_royal"
+  },
+  {
+    "name": "Myra",
+    "surname": "Wuckert",
+    "dateOfBirth": "2018-12-06"
+  },
+  {
+    "name": "Makenna",
+    "surname": "Bashirian",
+    "dateOfBirth": "2003-07-20"
+  },
+    {
+      "name": "Alex",
+      "surname": "Johnson",
+      "dateOfBirth": "1995-03-14",
+      "username": "alex95"
+    },
+    {
+      "name": "Sophia",
+      "surname": "Miller",
+      "dateOfBirth": "2001-07-09"
+    },
+    {
+      "name": "Ethan",
+      "surname": "Smith",
+      "dateOfBirth": "1995-03-14"
+    },
+    {
+      "name": "Liam",
+      "surname": "Brown",
+      "dateOfBirth": "1988-11-23",
+      "username": "liam_b"
+    },
+    {
+      "name": "Sophia",
+      "surname": "Williams",
+      "dateOfBirth": "2001-07-09",
+      "username": "sophia2001"
+    },
+    {
+      "name": "Olivia",
+      "surname": "Taylor",
+      "dateOfBirth": "2010-01-30"
+    },
+    {
+      "name": "Noah",
+      "surname": "Davis",
+      "dateOfBirth": "1999-12-12",
+      "username": "noah_d"
+    },
+    {
+      "name": "Emma",
+      "surname": "Moore",
+      "dateOfBirth": "2005-05-05"
+    },
+    {
+      "name": "Alex",
+      "surname": "Johnson",
+      "dateOfBirth": "1995-03-14"
+    },
+    {
+      "name": "Mason",
+      "surname": "Clark",
+      "dateOfBirth": "1980-08-18",
+      "username": "mason80"
+    }
+]

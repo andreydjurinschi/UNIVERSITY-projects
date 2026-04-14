@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <excludeFromCompile>
+      <directory url="file://$PROJECT_DIR$/softLab02/src/main/resources/archetype-resources" includeSubdirectories="true" />
+    </excludeFromCompile>
+    <annotationProcessing>
+      <profile name="Maven default annotation processors profile" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <module name="softLab05" />
+        <module name="class_hierarchy" />
+        <module name="library" />
+        <module name="interfaces_usage" />
+        <module name="softlab02" />
+        <module name="builder03" />
+        <module name="softLab" />
+        <module name="softLab01" />
+        <module name="softLab02" />
+        <module name="user_app" />
+      </profile>
+    </annotationProcessing>
+    <bytecodeTargetLevel>
+      <module name="SoftLab02" target="1.8" />
+      <module name="softLab03" target="24" />
+    </bytecodeTargetLevel>
+  </component>
+  <component name="JavacSettings">
+    <option name="ADDITIONAL_OPTIONS_OVERRIDE">
+      <module name="softLab" options="-parameters" />
+      <module name="softLab01" options="-parameters" />
+    </option>
+  </component>
+</project>
